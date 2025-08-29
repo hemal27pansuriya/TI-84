@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TI 84 Calculator Online - Free Graphing Calculator Simulator</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet">
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <h1 class="hero-title">TI 84 Calculator Online</h1>
+        <p class="hero-subtitle">Free Graphing Calculator Simulator - No
+          Downloads Required</p>
+        <p class="lead">Experience the full power of a TI-84 Plus calculator
+          right in your browser. Perfect for students, teachers, and
+          professionals.</p>
+      </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="calculator-container">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-12 col-lg-6">
+            <div class="calculator">
+              <div class="display">
+                <div class="display-content" id="display">
+                  TI-84 Plus CE<br>
+                  Ready to calculate...
+                </div>
+              </div>
+
+              <div class="color-mode-indicator">
+                <button class="mode-btn mode-normal active"
+                  id="normalMode">Normal</button>
+                <button class="mode-btn mode-second"
+                  id="secondMode">2ND</button>
+                <button class="mode-btn mode-alpha"
+                  id="alphaMode">Alpha</button>
+              </div>
+
+              <div class="button-grid">
+                <!-- Row 1 -->
+                <button class="calc-btn btn-function" data-primary="Y="
+                  data-second data-alpha>
+                  <div class="btn-primary-text">Y=</div>
+                </button>
+                <button class="calc-btn btn-function" data-primary="WINDOW"
+                  data-second="TBLSET" data-alpha>
+                  <div class="btn-secondary-text">TBLSET</div>
+                  <div class="btn-primary-text">WINDOW</div>
+                </button>
+                <button class="calc-btn btn-function" data-primary="ZOOM"
+                  data-second="FORMAT" data-alpha>
+                  <div class="btn-secondary-text">FORMAT</div>
+                  <div class="btn-primary-text">ZOOM</div>
+                </button>
+                <button class="calc-btn btn-function" data-primary="TRACE"
+                  data-second="CALC" data-alpha>
+                  <div class="btn-secondary-text">CALC</div>
+                  <div class="btn-primary-text">TRACE</div>
+                </button>
+                <button class="calc-btn btn-function" data-primary="GRAPH"
+                  data-second="TABLE" data-alpha>
+                  <div class="btn-secondary-text">TABLE</div>
+                  <div class="btn-primary-text">GRAPH</div>
+                </button>
+
+                <!-- Row 2 -->
+                <button class="calc-btn" data-primary="2ND" data-second
+                  data-alpha>
+                  <div class="btn-primary-text"
+                    style="color: #007bff;">2ND</div>
+                </button>
+                <button class="calc-btn" data-primary="MODE" data-second="QUIT"
+                  data-alpha>
+                  <div class="btn-secondary-text">QUIT</div>
+                  <div class="btn-primary-text">MODE</div>
+                </button>
+                <button class="calc-btn" data-primary="DEL" data-second="INS"
+                  data-alpha>
+                  <div class="btn-secondary-text">INS</div>
+                  <div class="btn-primary-text">DEL</div>
+                </button>
+                <button class="calc-btn" data-primary="↑" data-second
+                  data-alpha>
+                  <div class="btn-primary-text">↑</div>
+                </button>
+                <button class="calc-btn" data-primary="CLEAR" data-second
+                  data-alpha>
+                  <div class="btn-primary-text">CLEAR</div>
+                </button>
+
+                <!-- Row 3 -->
+                <button class="calc-btn" data-primary="ALPHA" data-second
+                  data-alpha>
+                  <div class="btn-primary-text"
+                    style="color: #28a745;">ALPHA</div>
+                </button>
+                <button class="calc-btn" data-primary="STAT" data-second="LIST"
+                  data-alpha="F">
+                  <div class="btn-alpha-text">F</div>
+                  <div class="btn-secondary-text">LIST</div>
+                  <div class="btn-primary-text">STAT</div>
+                </button>
+                <button class="calc-btn" data-primary="←" data-second
+                  data-alpha="G">
+                  <div class="btn-alpha-text">G</div>
+                  <div class="btn-primary-text">←</div>
+                </button>
+                <button class="calc-btn" data-primary="↓" data-second
+                  data-alpha="H">
+                  <div class="btn-alpha-text">H</div>
+                  <div class="btn-primary-text">↓</div>
+                </button>
+                <button class="calc-btn" data-primary="→" data-second
+                  data-alpha="I">
+                  <div class="btn-alpha-text">I</div>
+                  <div class="btn-primary-text">→</div>
+                </button>
+
+                <!-- Row 4 -->
+                <button class="calc-btn" data-primary="MATH" data-second="TEST"
+                  data-alpha="J">
+                  <div class="btn-alpha-text">J</div>
+                  <div class="btn-secondary-text">TEST</div>
+                  <div class="btn-primary-text">MATH</div>
+                </button>
+                <button class="calc-btn" data-primary="APPS" data-second="ANGLE"
+                  data-alpha="K">
+                  <div class="btn-alpha-text">K</div>
+                  <div class="btn-secondary-text">ANGLE</div>
+                  <div class="btn-primary-text">APPS</div>
+                </button>
+                <button class="calc-btn" data-primary="PRGM" data-second="DRAW"
+                  data-alpha="L">
+                  <div class="btn-alpha-text">L</div>
+                  <div class="btn-secondary-text">DRAW</div>
+                  <div class="btn-primary-text">PRGM</div>
+                </button>
+                <button class="calc-btn" data-primary="VARS" data-second="DISTR"
+                  data-alpha="M">
+                  <div class="btn-alpha-text">M</div>
+                  <div class="btn-secondary-text">DISTR</div>
+                  <div class="btn-primary-text">VARS</div>
+                </button>
+                <button class="calc-btn" data-primary="MATRIX"
+                  data-second="MATRIX" data-alpha="N">
+                  <div class="btn-alpha-text">N</div>
+                  <div class="btn-secondary-text">MATRIX</div>
+                  <div class="btn-primary-text">MATRIX</div>
+                </button>
+
+                <!-- Row 5 -->
+                <button class="calc-btn" data-primary="X,T,θ,n"
+                  data-second="LINK" data-alpha="O">
+                  <div class="btn-alpha-text">O</div>
+                  <div class="btn-secondary-text">LINK</div>
+                  <div class="btn-primary-text">X,T,θ,n</div>
+                </button>
+                <button class="calc-btn" data-primary="SIN" data-second="SIN⁻¹"
+                  data-alpha="P">
+                  <div class="btn-alpha-text">P</div>
+                  <div class="btn-secondary-text">SIN⁻¹</div>
+                  <div class="btn-primary-text">SIN</div>
+                </button>
+                <button class="calc-btn" data-primary="COS" data-second="COS⁻¹"
+                  data-alpha="Q">
+                  <div class="btn-alpha-text">Q</div>
+                  <div class="btn-secondary-text">COS⁻¹</div>
+                  <div class="btn-primary-text">COS</div>
+                </button>
+                <button class="calc-btn" data-primary="TAN" data-second="TAN⁻¹"
+                  data-alpha="R">
+                  <div class="btn-alpha-text">R</div>
+                  <div class="btn-secondary-text">TAN⁻¹</div>
+                  <div class="btn-primary-text">TAN</div>
+                </button>
+                <button class="calc-btn" data-primary="^" data-second="π"
+                  data-alpha="S">
+                  <div class="btn-alpha-text">S</div>
+                  <div class="btn-secondary-text">π</div>
+                  <div class="btn-primary-text">^</div>
+                </button>
+
+                <!-- Row 6 -->
+                <button class="calc-btn" data-primary="," data-second="EE"
+                  data-alpha="T">
+                  <div class="btn-alpha-text">T</div>
+                  <div class="btn-secondary-text">EE</div>
+                  <div class="btn-primary-text">,</div>
+                </button>
+                <button class="calc-btn" data-primary="(" data-second="{"
+                  data-alpha="U">
+                  <div class="btn-alpha-text">U</div>
+                  <div class="btn-secondary-text">{</div>
+                  <div class="btn-primary-text">(</div>
+                </button>
+                <button class="calc-btn" data-primary=")" data-second="}"
+                  data-alpha="V">
+                  <div class="btn-alpha-text">V</div>
+                  <div class="btn-secondary-text">}</div>
+                  <div class="btn-primary-text">)</div>
+                </button>
+                <button class="calc-btn btn-operation" data-primary="÷"
+                  data-second="e" data-alpha="W">
+                  <div class="btn-alpha-text">W</div>
+                  <div class="btn-secondary-text">e</div>
+                  <div class="btn-primary-text">÷</div>
+                </button>
+                <button class="calc-btn" data-primary="LOG" data-second="10^x"
+                  data-alpha="X">
+                  <div class="btn-alpha-text">X</div>
+                  <div class="btn-secondary-text">10^x</div>
+                  <div class="btn-primary-text">LOG</div>
+                </button>
+
+                <!-- Row 7 -->
+                <button class="calc-btn btn-number" data-primary="7"
+                  data-second="u" data-alpha="Y">
+                  <div class="btn-alpha-text">Y</div>
+                  <div class="btn-secondary-text">u</div>
+                  <div class="btn-primary-text">7</div>
+                </button>
+                <button class="calc-btn btn-number" data-primary="8"
+                  data-second="v" data-alpha="Z">
+                  <div class="btn-alpha-text">Z</div>
+                  <div class="btn-secondary-text">v</div>
+                  <div class="btn-primary-text">8</div>
+                </button>
+                <button class="calc-btn btn-number" data-primary="9"
+                  data-second="w" data-alpha="θ">
+                  <div class="btn-alpha-text">θ</div>
+                  <div class="btn-secondary-text">w</div>
+                  <div class="btn-primary-text">9</div>
+                </button>
+                <button class="calc-btn btn-operation" data-primary="×"
+                  data-second="[" data-alpha>
+                  <div class="btn-secondary-text">[</div>
+                  <div class="btn-primary-text">×</div>
+                </button>
+                <button class="calc-btn" data-primary="LN" data-second="e^x"
+                  data-alpha>
+                  <div class="btn-secondary-text">e^x</div>
+                  <div class="btn-primary-text">LN</div>
+                </button>
+
+                <!-- Row 8 -->
+                <button class="calc-btn btn-number" data-primary="4" data-second
+                  data-alpha>
+                  <div class="btn-primary-text">4</div>
+                </button>
+                <button class="calc-btn btn-number" data-primary="5" data-second
+                  data-alpha>
+                  <div class="btn-primary-text">5</div>
+                </button>
+                <button class="calc-btn btn-number" data-primary="6"
+                  data-second="]" data-alpha>
+                  <div class="btn-secondary-text">]</div>
+                  <div class="btn-primary-text">6</div>
+                </button>
+                <button class="calc-btn btn-operation" data-primary="−"
+                  data-second data-alpha>
+                  <div class="btn-primary-text">−</div>
+                </button>
+                <button class="calc-btn" data-primary="STO→" data-second="RCL"
+                  data-alpha>
+                  <div class="btn-secondary-text">RCL</div>
+                  <div class="btn-primary-text">STO→</div>
+                </button>
+
+                <!-- Row 9 -->
+                <button class="calc-btn btn-number" data-primary="1" data-second
+                  data-alpha>
+                  <div class="btn-primary-text">1</div>
+                </button>
+                <button class="calc-btn btn-number" data-primary="2" data-second
+                  data-alpha>
+                  <div class="btn-primary-text">2</div>
+                </button>
+                <button class="calc-btn btn-number" data-primary="3" data-second
+                  data-alpha>
+                  <div class="btn-primary-text">3</div>
+                </button>
+                <button class="calc-btn btn-operation" data-primary="+"
+                  data-second data-alpha>
+                  <div class="btn-primary-text">+</div>
+                </button>
+                <button class="calc-btn" data-primary="ON" data-second="OFF"
+                  data-alpha>
+                  <div class="btn-secondary-text">OFF</div>
+                  <div class="btn-primary-text">ON</div>
+                </button>
+
+                <!-- Row 10 -->
+                <button class="calc-btn btn-number btn-wide" data-primary="0"
+                  data-second data-alpha>
+                  <div class="btn-primary-text">0</div>
+                </button>
+                <button class="calc-btn btn-number" data-primary="." data-second
+                  data-alpha>
+                  <div class="btn-primary-text">.</div>
+                </button>
+                <button class="calc-btn" data-primary="(−)" data-second="ANS"
+                  data-alpha>
+                  <div class="btn-secondary-text">ANS</div>
+                  <div class="btn-primary-text">(−)</div>
+                </button>
+                <button class="calc-btn btn-operation" data-primary="ENTER"
+                  data-second="ENTRY" data-alpha>
+                  <div class="btn-secondary-text">ENTRY</div>
+                  <div class="btn-primary-text">ENTER</div>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 mt-4 mt-lg-0">
+            <h2 class="mb-4" style="color: white;">Why Use Our TI 84 Calculator
+              Online?</h2>
+            <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem;">The
+              TI-84 Plus and TI-84 Plus CE are two of the most popular
+              calculators used in schools and universities for graphing,
+              algebra, calculus, and more. But not everyone has access to these
+              expensive devices at all times. That's where our online TI-84
+              calculator comes in handy. It's available 24/7, requires no
+              installation, and is 100% free.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="content-section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="display-4 fw-bold text-primary">Key Features</h2>
+          <p class="lead text-muted">Everything you need in a powerful graphing
+            calculator</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="feature-card">
+              <i class="fas fa-chart-line feature-icon"></i>
+              <h4>Graphing Capabilities</h4>
+              <p>Plot functions, graphs, and equations with ease. Visualize
+                complex mathematical relationships instantly.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-card">
+              <i class="fas fa-calculator feature-icon"></i>
+              <h4>Scientific Functions</h4>
+              <p>Solve algebraic expressions, calculus problems, and advanced
+                mathematical operations with precision.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-card">
+              <i class="fas fa-mobile-alt feature-icon"></i>
+              <h4>Cross-Platform</h4>
+              <p>Works perfectly on desktop, tablet, and mobile devices. No
+                downloads or installations required.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-card">
+              <i class="fas fa-graduation-cap feature-icon"></i>
+              <h4>Educational Tool</h4>
+              <p>Perfect for students, teachers, and professionals in
+                mathematics, engineering, and science fields.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-card">
+              <i class="fas fa-sync-alt feature-icon"></i>
+              <h4>TI-84 Plus Compatible</h4>
+              <p>Our simulator mimics the experience of using both TI-84 Plus
+                and TI-84 Plus CE models accurately.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-card">
+              <i class="fas fa-dollar-sign feature-icon"></i>
+              <h4>Completely Free</h4>
+              <p>100% free to use with no hidden fees, subscriptions, or
+                limitations. Full access to all features.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instructions Section -->
+    <section style="background: #f8f9fa; padding: 80px 0;">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="display-4 fw-bold text-primary">How to Use the TI 84
+            Calculator Online</h2>
+          <p class="lead text-muted">Simple steps to get started with your
+            calculations</p>
+        </div>
+        <div class="row">
+          <div class="col-lg-8 mx-auto">
+            <div class="bg-white p-5 rounded-4 shadow">
+              <h4 class="mb-4">Step-by-Step Instructions:</h4>
+              <ol class="list-group list-group-numbered">
+                <li class="list-group-item border-0 px-0">
+                  <strong>Start Calculating:</strong> The calculator loads ready
+                  to use - no sign-up required.
+                </li>
+                <li class="list-group-item border-0 px-0">
+                  <strong>Choose Function Mode:</strong> Use Normal (black), 2ND
+                  (blue), or Alpha (green) modes for different button functions.
+                </li>
+                <li class="list-group-item border-0 px-0">
+                  <strong>Enter Equations:</strong> Input your mathematical
+                  expressions using the on-screen keypad.
+                </li>
+                <li class="list-group-item border-0 px-0">
+                  <strong>Use Graphing Features:</strong> Access Y=, GRAPH, and
+                  WINDOW functions for plotting and visualization.
+                </li>
+                <li class="list-group-item border-0 px-0">
+                  <strong>Explore Advanced Features:</strong> Utilize MATH,
+                  STAT, and APPS menus for complex calculations.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="content-section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="display-4 fw-bold text-primary">Frequently Asked
+            Questions</h2>
+          <p class="lead text-muted">Common questions about our TI 84 calculator
+            online</p>
+        </div>
+        <div class="row">
+          <div class="col-lg-8 mx-auto">
+            <div class="faq-item">
+              <div class="faq-question" onclick="toggleFAQ(this)">
+                <i class="fas fa-plus float-end"></i>
+                Is the online TI 84 calculator free?
+              </div>
+              <div class="faq-answer">
+                <p>Yes, our TI 84 calculator online is completely free to use
+                  with no hidden fees or subscriptions. You get full access to
+                  all calculator features without any limitations.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question" onclick="toggleFAQ(this)">
+                <i class="fas fa-plus float-end"></i>
+                Does it work like a real TI-84 Plus calculator?
+              </div>
+              <div class="faq-answer">
+                <p>Yes, our simulator is designed to mimic the real TI-84 Plus
+                  and TI-84 Plus CE calculators, providing a similar user
+                  experience with the same button layout, functions, and
+                  capabilities.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question" onclick="toggleFAQ(this)">
+                <i class="fas fa-plus float-end"></i>
+                Can I use this calculator on mobile devices?
+              </div>
+              <div class="faq-answer">
+                <p>Absolutely! Our calculator is optimized for both desktop and
+                  mobile browsers, so you can use it on smartphones, tablets,
+                  and computers with equal functionality.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question" onclick="toggleFAQ(this)">
+                <i class="fas fa-plus float-end"></i>
+                Do I need to download or install anything?
+              </div>
+              <div class="faq-answer">
+                <p>No downloads or installations required! The calculator runs
+                  directly in your web browser. Just visit our website and start
+                  calculating immediately.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question" onclick="toggleFAQ(this)">
+                <i class="fas fa-plus float-end"></i>
+                What subjects can I use this calculator for?
+              </div>
+              <div class="faq-answer">
+                <p>This calculator is perfect for algebra, calculus,
+                  trigonometry, statistics, pre-calculus, and other advanced
+                  mathematics courses. It's widely used in high school and
+                  college-level math and science classes.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question" onclick="toggleFAQ(this)">
+                <i class="fas fa-plus float-end"></i>
+                How do the color-coded functions work?
+              </div>
+              <div class="faq-answer">
+                <p>Each button has multiple functions: Normal (black text), 2ND
+                  (blue text), and Alpha (green text). Select the appropriate
+                  mode first, then press the button to access that function. For
+                  example, press "2ND" then "SIN" to get "SIN⁻¹".</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who Can Benefit Section -->
+    <section
+      style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 80px 0; color: white;">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="display-4 fw-bold">Who Can Benefit from This Online TI 84
+            Calculator?</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4 text-center">
+            <i class="fas fa-user-graduate"
+              style="font-size: 4rem; margin-bottom: 20px; opacity: 0.9;"></i>
+            <h4>Students</h4>
+            <p>Whether you're in high school or college, this tool is perfect
+              for math, science, and engineering courses. Access advanced
+              calculations anytime, anywhere.</p>
+          </div>
+          <div class="col-md-4 text-center">
+            <i class="fas fa-chalkboard-teacher"
+              style="font-size: 4rem; margin-bottom: 20px; opacity: 0.9;"></i>
+            <h4>Teachers</h4>
+            <p>Use the TI-84 online in classrooms for demonstrations or during
+              virtual learning sessions. Perfect for showing calculations on
+              projectors.</p>
+          </div>
+          <div class="col-md-4 text-center">
+            <i class="fas fa-briefcase"
+              style="font-size: 4rem; margin-bottom: 20px; opacity: 0.9;"></i>
+            <h4>Professionals</h4>
+            <p>Engineers, data analysts, and other professionals who need a
+              reliable graphing calculator on the go will find this tool
+              incredibly useful.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
